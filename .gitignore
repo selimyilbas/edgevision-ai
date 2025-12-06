@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Ultralytics / runs (log ve görseller)
+runs/
+wandb/
+
+# Büyük datasetler (COCO vs.)
+datasets/coco128/
+calibration/images/
+
+# TensorRT engineleri (platform spesifik)
+models/*.engine
+models/calibration.cache
+
+# Docker çöpü
+*.log
